@@ -1,4 +1,4 @@
-### Mockups ### 
+### Mockups
 
 ![](http://i.imgur.com/m3VDLKT.jpg)
 
